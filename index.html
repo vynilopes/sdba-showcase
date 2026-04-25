@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDBA | Showcase</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <!-- Fundo Interativo -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Subliminar -->
+    <div class="subliminal-hint">Busquem conhecimento.</div>
+
+    <!-- Header / Nav -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="SDBA Logo" class="nav-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#historia">Gênese</a></li>
+                <li><a href="#funcionalidades">Recursos</a></li>
+                <li><a href="#interface">Interface</a></li>
+                <li><a href="#sobre">Créditos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <img src="assets/logo.png" alt="SDBA Logo" class="hero-logo fade-in">
+            <h1 class="fade-in delay-1">A Blockchain Descentralizada de <span class="highlight">Conhecimento</span></h1>
+            <p class="fade-in delay-2">Uma arquitetura robusta desenhada para centralizar, proteger e transmitir a inteligência da rede Dakila Bahia.</p>
+            <div class="hero-btns fade-in delay-3">
+                <a href="#interface" class="btn btn-primary">Ver Interface</a>
+                <a href="#funcionalidades" class="btn btn-outline">Funcionalidades</a>
+            </div>
+            <div class="launch-status fade-in delay-4">
+                <div class="status-badge">
+                    <i class="fas fa-clock"></i> LANÇAMENTO EM BREVE
+                </div>
+                <p>Para mais informações, entre em contato:</p>
+                <a href="mailto:vynitechcontato@gmail.com" class="contact-link">vynitechcontato@gmail.com</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Gênese do Sistema -->
+    <section id="historia" class="about-sdba section reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title left">A Gênese do SDBA</h2>
+                    <p>O SDBA surgiu de uma análise crítica sobre a fragilidade da informação na era digital. Manter mídias, pesquisas e arquivos em nuvens centralizadas e redes sociais de terceiros representa um risco iminente: a perda definitiva do acesso e a volatilidade do conhecimento.</p>
+                    <p>Inspirado na filosofia de <strong>Dakila Pesquisas</strong>, o sistema foi arquitetado para ser um <em>Uplink</em> de segurança local e descentralizado. Não se trata apenas de um banco de dados, mas de um legado tecnológico para a preservação da verdade e da inteligência estratégica.</p>
+                </div>
+                <div class="about-philosophy">
+                    <div class="philosophy-box">
+                        <i class="fas fa-microchip accent-icon"></i>
+                        <p>"Nós temos que pensar, sentir e agir na via oposta do que o sistema apresenta. O SDBA é a ferramenta física desse despertar."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="funcionalidades" class="features section reveal">
+        <div class="container">
+            <h2 class="section-title">Engenharia de Elite</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-vault"></i>
+                    <h3>Acervo Blindado</h3>
+                    <p>Centralização de documentos, vídeos e áudios com metadados estruturados e busca instantânea.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-satellite-dish"></i>
+                    <h3>Transmissão Segura</h3>
+                    <p>Protocolo de upload otimizado para grandes volumes de dados diretamente para armazenamento externo.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Motor de IA</h3>
+                    <p>Assistente inteligente integrado para análise e catalogação automatizada do conhecimento.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users-viewfinder"></i>
+                    <h3>Rede Ativa</h3>
+                    <p>Comunicação em tempo real através de Chat, Rádio interna e Salas de Reunião.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interface Showcase (Gallery) -->
+    <section id="interface" class="showcase section reveal">
+        <div class="container">
+            <h2 class="section-title">Interface Operacional</h2>
+            <p class="section-subtitle">Visualização otimizada para Desktop e Smartphones.</p>
+            
+            <div class="gallery">
+                <!-- Card Acervo -->
+                <div class="mockup-container">
+                    <div class="mockup-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="mockup-title">ACERVO PRINCIPAL</span>
+                    </div>
+                    <div class="mockup-body">
+                        <img src="assets/acervo.png" alt="Tela do Acervo" onerror="this.src='https://via.placeholder.com/800x450/111/D4AF37?text=PRINT+DO+ACERVO'">
+                    </div>
+                    <div class="mockup-info">
+                        <h4>Gestão de Dados</h4>
+                        <p>Filtros dinâmicos e organização tática por bases e categorias.</p>
+                    </div>
+                </div>
+
+                <!-- Card Upload -->
+                <div class="mockup-container">
+                    <div class="mockup-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="mockup-title">TRANSMISSÃO DE SINAL</span>
+                    </div>
+                    <div class="mockup-body">
+                        <img src="assets/upload.png" alt="Tela de Upload" onerror="this.src='https://via.placeholder.com/800x450/111/0095DA?text=PRINT+DO+UPLOAD'">
+                    </div>
+                    <div class="mockup-info">
+                        <h4>Upload Direto</h4>
+                        <p>Interface simplificada para envio de arquivos físicos ao RAID.</p>
+                    </div>
+                </div>
+
+                <!-- Card Mobile -->
+                <div class="mockup-container mobile-mockup">
+                    <div class="mockup-header">
+                        <span class="mockup-title">MOBILE-FIRST</span>
+                    </div>
+                    <div class="mockup-body">
+                        <img src="assets/mobile.png" alt="Visualização Mobile" onerror="this.src='https://via.placeholder.com/300x600/111/D4AF37?text=PRINT+MOBILE'">
+                    </div>
+                    <div class="mockup-info">
+                        <h4>Foco na Mobilidade</h4>
+                        <p>Acesso total na palma da mão, em qualquer base.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credits Section -->
+    <footer id="sobre">
+        <div class="container">
+            <div class="footer-content">
+                <div class="creator-profile reveal">
+                    <div class="profile-frame">
+                        <!-- Substitua 'assets/foto_vynicius.png' pela sua foto -->
+                        <img src="assets/foto_vynicius.png" alt="Vynicius" class="profile-img" onerror="this.src='https://via.placeholder.com/150x150/111/D4AF37?text=FOTO'">
+                    </div>
+                    <div class="credits">
+                        <p class="crafted">Arquitetado e Desenvolvido por</p>
+                        <h2 class="creator">Vynicius</h2>
+                        <p class="support">Com o apoio tático e colaboração dos</p>
+                        <p class="associados">Associados Dakila (Salvador - BA)</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 SDBA Project. Todos os direitos reservados. 🛡️</p>
+                    <div class="socials">
+                        <i class="fab fa-github"></i>
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // --- MOTOR DE PARTÍCULAS INTERATIVAS ---
+        const canvas = document.getElementById('particleCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        const mouse = { x: null, y: null, radius: 150 };
+
+        window.addEventListener('mousemove', (e) => { mouse.x = e.x; mouse.y = e.y; });
+
+        function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 1;
+                this.baseX = this.x; this.baseY = this.y;
+                this.density = (Math.random() * 30) + 1;
+                this.speedX = (Math.random() * 1 - 0.5);
+                this.speedY = (Math.random() * 1 - 0.5);
+            }
+            update() {
+                this.x += this.speedX; this.y += this.speedY;
+                if (this.x > canvas.width || this.x < 0) this.speedX *= -1;
+                if (this.y > canvas.height || this.y < 0) this.speedY *= -1;
+                let dx = mouse.x - this.x; let dy = mouse.y - this.y;
+                let distance = Math.sqrt(dx * dx + dy * dy);
+                if (distance < mouse.radius) {
+                    const forceDirectionX = dx / distance; const forceDirectionY = dy / distance;
+                    const force = (mouse.radius - distance) / mouse.radius;
+                    this.x -= forceDirectionX * force * 5; this.y -= forceDirectionY * force * 5;
+                }
+            }
+            draw() {
+                ctx.fillStyle = 'rgba(212, 175, 55, 0.4)';
+                ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.closePath(); ctx.fill();
+            }
+        }
+
+        function init() {
+            particles = [];
+            const numberOfParticles = (canvas.width * canvas.height) / 9000;
+            for (let i = 0; i < numberOfParticles; i++) particles.push(new Particle());
+        }
+
+        function connect() {
+            for (let a = 0; a < particles.length; a++) {
+                for (let b = a; b < particles.length; b++) {
+                    let dx = particles[a].x - particles[b].x;
+                    let dy = particles[a].y - particles[b].y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 100) {
+                        ctx.strokeStyle = `rgba(212, 175, 55, ${(1 - (distance / 100)) * 0.2})`;
+                        ctx.lineWidth = 1; ctx.beginPath();
+                        ctx.moveTo(particles[a].x, particles[a].y);
+                        ctx.lineTo(particles[b].x, particles[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particles.length; i++) { particles[i].update(); particles[i].draw(); }
+            connect(); requestAnimationFrame(animate);
+        }
+
+        init(); animate();
+
+        // --- MOTOR DE REVELAÇÃO AO ROLAR (SCROLL REVEAL) ---
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, observerOptions);
+        document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
